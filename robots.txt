@@ -1,0 +1,3 @@
+# 준비 중 — 페이지를 다 올리고 연 날 Allow로 바꿈
+User-agent: *
+Disallow: /
